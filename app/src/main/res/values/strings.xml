@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">PPCheckingSchoolPapers</string>
+
+    <string name="nav_setup">Тест</string>
+    <string name="nav_scan">Сканирование</string>
+    <string name="nav_report">Отчёт</string>
+
+    <string name="setup_title_label">Название теста</string>
+    <string name="setup_question_count_label">Количество вопросов</string>
+    <string name="setup_save">Сохранить шаблон</string>
+    <string name="scan_student_name">Фамилия и имя ученика</string>
+    <string name="scan_pick_photo">Сканировать работу</string>
+    <string name="scan_save_result">Сохранить результат</string>
+    <string name="report_empty">Ещё нет проверенных работ</string>
+    <string name="report_score">%1$d из %2$d (%3$d%%)</string>
+    <string name="report_title">Отчёт</string>
+    <string name="report_template_prefix">Тест: %1$s</string>
+    <string name="report_clear_all">Очистить отчёты</string>
+    <string name="report_clear_progress">Очищаем...</string>
+    <string name="report_export_pdf">Экспорт</string>
+    <string name="report_export_progress">Экспорт...</string>
+</resources>
